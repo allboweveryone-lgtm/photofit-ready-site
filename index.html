@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PhotoFit – Free Passport, Visa &amp; Photo Size Maker (Online)</title>
+<meta name="description" content="Free online photo maker for passport, visa, ID and social media sizes. Crop to the exact size, set a white background and download. Private: photos never leave your device.">
+<style>
+:root{--ink:#0f2a43;--paper:#eef2f6;--card:#fff;--line:#cdd8e3;--accent:#0a7d6e;--muted:#52667a}
+@media (prefers-color-scheme:dark){:root{--ink:#e6eef6;--paper:#0e1a26;--card:#152433;--line:#2b4157;--accent:#3fc4b0;--muted:#9fb3c6}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+header,main,footer{max-width:960px;margin:0 auto;padding:0 16px}
+header{padding-top:24px}
+.brand{font-weight:700;letter-spacing:.2px}
+h1{font:700 clamp(26px,5vw,40px)/1.15 Georgia,"Times New Roman",serif;margin:12px 0 6px}
+.sub{color:var(--muted);margin:0 0 18px;max-width:60ch}
+.ad{min-height:90px;display:flex;align-items:center;justify-content:center;border:1px dashed var(--line);color:var(--muted);font-size:13px;margin:14px 0}
+.tool{display:grid;grid-template-columns:1fr;gap:18px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px}
+@media(min-width:760px){.tool{grid-template-columns:340px 1fr}}
+label{display:block;font-weight:600;margin:12px 0 4px}
+select,input[type=color],input[type=file]{width:100%;font:inherit;padding:8px;border:1px solid var(--line);border-radius:6px;background:var(--paper);color:var(--ink)}
+input[type=color]{height:40px;padding:2px}
+input[type=range]{width:100%}
+.stage{position:relative;margin:0 auto;width:100%;max-width:320px;touch-action:none;cursor:grab;border:1px solid var(--line);background:repeating-conic-gradient(#ccd 0 25%,#fff 0 50%) 0 0/16px 16px}
+.stage canvas{display:block;width:100%;height:auto}
+.guide{position:absolute;left:25%;top:10%;width:50%;height:66%;border:2px dashed rgba(10,125,110,.85);border-radius:50%;pointer-events:none}
+.hint{font-size:13px;color:var(--muted);text-align:center;margin:8px 0}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+button{font:inherit;font-weight:600;padding:10px 16px;border-radius:6px;border:1px solid var(--accent);cursor:pointer}
+.primary{background:var(--accent);color:#fff}
+.second{background:transparent;color:var(--accent)}
+button:disabled{opacity:.45;cursor:not-allowed}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+section{margin:28px 0}
+h2{font:700 22px/1.25 Georgia,serif;margin:0 0 8px}
+table{border-collapse:collapse;width:100%;max-width:520px}
+td,th{border-bottom:1px solid var(--line);padding:6px 8px;text-align:left}
+details{border-bottom:1px solid var(--line);padding:8px 0}
+summary{cursor:pointer;font-weight:600}
+footer{padding:20px 16px 40px;color:var(--muted);font-size:13px}
+footer a,.links a{color:var(--accent)}.links{columns:2 220px;list-style:none;padding:0;margin:0}.links li{padding:3px 0}</style>
+<meta name="google-site-verification" content="CL5akkAox4ozg-wQBcrdJTd9u9W_YxdRHAsVtX20N_M" /><link rel="canonical" href="https://photofit.allboweveryone.workers.dev/"><meta property="og:title" content="PhotoFit – Free Passport, Visa &amp; Photo Size Maker (Online)"><meta property="og:description" content="Free online photo maker for passport, visa, ID and social media sizes. Crop to the exact size, set a white background and download. Private: photos never leave your device."><meta property="og:url" content="https://photofit.allboweveryone.workers.dev/"><meta property="og:type" content="website"><script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebApplication", "name": "Free Passport & Visa Photo Maker", "url": "https://photofit.allboweveryone.workers.dev/", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}}</script><script>window.STATIC=1;window.PRESET="us-passport";</script></head>
+<body>
+<header>
+  <a class="brand" href="/" style="text-decoration:none;color:inherit">PhotoFit</a>
+  <h1 id="h1">Free Passport &amp; Visa Photo Maker</h1>
+  <p class="sub" id="lead">Choose a document, drag your photo into place and download it at the exact size. Your photo never leaves your device.</p>
+</header>
+<main>
+  <!-- ADSTERRA: paste your banner code (e.g. 728x90 / 320x50) inside this div -->
+  <div class="ad" id="ad-top" style="border:none;"><div style="text-align:center;max-width:100%;overflow:hidden;">
+<script>
+  atOptions = {
+    'key' : 'b0e6736c6d041c6482f98d2ce37c6a06',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/b0e6736c6d041c6482f98d2ce37c6a06"></script>
+</div></div>
+
+  <div class="tool">
+    <div>
+      <label for="doc">Document</label>
+      <select id="doc"></select>
+      <label for="file">Your photo</label>
+      <input id="file" type="file" accept="image/*">
+      <label for="zoom">Zoom</label>
+      <input id="zoom" type="range" min="1" max="4" step="0.01" value="1">
+      <label for="bg">Background colour</label>
+      <input id="bg" type="color" value="#ffffff">
+      <div class="btns">
+        <button class="primary" id="dl" disabled>Download photo (JPG)</button>
+        <button class="second" id="sheet" disabled>Print sheet 4×6 in</button>
+      </div>
+    </div>
+    <div>
+      <div class="stage" id="stage">
+        <canvas id="cv" width="600" height="600"></canvas>
+        <div class="guide" id="guide"></div>
+      </div>
+      <p class="hint" id="hint">Upload a photo, then drag it to centre your face inside the dashed oval.</p>
+    </div>
+  </div>
+
+  
+
+  <section><h2>Passport photo sizes</h2><ul class="links"><li><a href="/us-passport-photo-size/">US Passport (2×2 in)</a></li><li><a href="/uk-passport-photo-size/">UK Passport (35×45 mm)</a></li><li><a href="/canada-passport-photo-size/">Canada Passport (50×70 mm)</a></li><li><a href="/india-passport-photo-size/">India Passport (2×2 in)</a></li><li><a href="/pakistan-passport-photo-size/">Pakistan Passport (35×45 mm)</a></li><li><a href="/australia-passport-photo-size/">Australia Passport (35×45 mm)</a></li><li><a href="/germany-passport-photo-size/">Germany Passport (35×45 mm)</a></li><li><a href="/france-passport-photo-size/">France Passport (35×45 mm)</a></li><li><a href="/italy-passport-photo-size/">Italy Passport (35×45 mm)</a></li><li><a href="/japan-passport-photo-size/">Japan Passport (35×45 mm)</a></li><li><a href="/south-korea-passport-photo-size/">South Korea Passport (35×45 mm)</a></li><li><a href="/singapore-passport-photo-size/">Singapore Passport (35×45 mm)</a></li><li><a href="/new-zealand-passport-photo-size/">New Zealand Passport (35×45 mm)</a></li><li><a href="/ireland-passport-photo-size/">Ireland Passport (35×45 mm)</a></li><li><a href="/philippines-passport-photo-size/">Philippines Passport (35×45 mm)</a></li><li><a href="/malaysia-passport-photo-size/">Malaysia Passport (35×50 mm)</a></li><li><a href="/brazil-passport-photo-size/">Brazil Passport (5×7 cm)</a></li><li><a href="/mexico-passport-photo-size/">Mexico Passport (35×45 mm)</a></li></ul></section><section><h2>Visa photo sizes</h2><ul class="links"><li><a href="/schengen-visa-photo-size/">Schengen Visa (35×45 mm)</a></li><li><a href="/us-visa-photo-size/">US Visa (2×2 in)</a></li><li><a href="/china-visa-photo-size/">China Visa (33×48 mm)</a></li><li><a href="/india-visa-photo-size/">India Visa (2×2 in)</a></li><li><a href="/uae-visa-photo-size/">UAE Visa (43×55 mm)</a></li><li><a href="/saudi-visa-photo-size/">Saudi Arabia Visa (40×60 mm)</a></li><li><a href="/japan-visa-photo-size/">Japan Visa (45×45 mm)</a></li></ul></section><section><h2>ID card photo sizes</h2><ul class="links"><li><a href="/india-pan-photo-size/">India PAN Card (25×35 mm)</a></li></ul></section><section><h2>Social media photo sizes</h2><ul class="links"><li><a href="/instagram-post-size/">Instagram Post (1080×1080 px)</a></li><li><a href="/instagram-story-size/">Instagram Story (1080×1920 px)</a></li><li><a href="/youtube-thumbnail-size/">YouTube Thumbnail (1280×720 px)</a></li><li><a href="/facebook-cover-size/">Facebook Cover (820×312 px)</a></li><li><a href="/linkedin-banner-size/">LinkedIn Banner (1584×396 px)</a></li><li><a href="/x-header-size/">X (Twitter) Header (1500×500 px)</a></li><li><a href="/whatsapp-dp-size/">WhatsApp Profile Picture (500×500 px)</a></li><li><a href="/pinterest-pin-size/">Pinterest Pin (1000×1500 px)</a></li></ul></section>
+
+  <section>
+    <h2>Common questions</h2>
+    <details><summary>Is my photo uploaded anywhere?</summary><p>No. Everything runs in your browser, so your photo stays on your device.</p></details>
+    <details><summary>What resolution is the download?</summary><p>300 DPI for printed documents, which is the standard for most passport and visa offices.</p></details>
+    <details><summary>Can I print it at home?</summary><p>Yes. Use the 4×6 in print sheet button, then print at 100% scale on photo paper.</p></details>
+    <details><summary>Does this guarantee my photo is accepted?</summary><p>It sets the exact size. Lighting, expression and background rules still apply, so check the official requirements.</p></details>
+  </section>
+</main>
+<footer><p><a href="/about.html">About</a> · <a href="/privacy.html">Privacy</a> · <a href="/contact.html">Contact</a></p><p>© PhotoFit · Sizes are a guide only. Always check the official requirements.</p></footer>
+
+<script>
+// Sizes: wmm/hmm for printed documents (rendered at 300 DPI), px for screen sizes.
+const DOCS=[{"id": "us-passport", "name": "US Passport (2×2 in)", "slug": "us-passport-photo-size", "wmm": 51, "hmm": 51}, {"id": "uk-passport", "name": "UK Passport (35×45 mm)", "slug": "uk-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "canada-passport", "name": "Canada Passport (50×70 mm)", "slug": "canada-passport-photo-size", "wmm": 50, "hmm": 70}, {"id": "india-passport", "name": "India Passport (2×2 in)", "slug": "india-passport-photo-size", "wmm": 51, "hmm": 51}, {"id": "pakistan-passport", "name": "Pakistan Passport (35×45 mm)", "slug": "pakistan-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "australia-passport", "name": "Australia Passport (35×45 mm)", "slug": "australia-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "germany-passport", "name": "Germany Passport (35×45 mm)", "slug": "germany-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "france-passport", "name": "France Passport (35×45 mm)", "slug": "france-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "italy-passport", "name": "Italy Passport (35×45 mm)", "slug": "italy-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "japan-passport", "name": "Japan Passport (35×45 mm)", "slug": "japan-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "south-korea-passport", "name": "South Korea Passport (35×45 mm)", "slug": "south-korea-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "singapore-passport", "name": "Singapore Passport (35×45 mm)", "slug": "singapore-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "new-zealand-passport", "name": "New Zealand Passport (35×45 mm)", "slug": "new-zealand-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "ireland-passport", "name": "Ireland Passport (35×45 mm)", "slug": "ireland-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "philippines-passport", "name": "Philippines Passport (35×45 mm)", "slug": "philippines-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "malaysia-passport", "name": "Malaysia Passport (35×50 mm)", "slug": "malaysia-passport-photo-size", "wmm": 35, "hmm": 50}, {"id": "brazil-passport", "name": "Brazil Passport (5×7 cm)", "slug": "brazil-passport-photo-size", "wmm": 50, "hmm": 70}, {"id": "mexico-passport", "name": "Mexico Passport (35×45 mm)", "slug": "mexico-passport-photo-size", "wmm": 35, "hmm": 45}, {"id": "schengen-visa", "name": "Schengen Visa (35×45 mm)", "slug": "schengen-visa-photo-size", "wmm": 35, "hmm": 45}, {"id": "us-visa", "name": "US Visa (2×2 in)", "slug": "us-visa-photo-size", "wmm": 51, "hmm": 51}, {"id": "china-visa", "name": "China Visa (33×48 mm)", "slug": "china-visa-photo-size", "wmm": 33, "hmm": 48}, {"id": "india-visa", "name": "India Visa (2×2 in)", "slug": "india-visa-photo-size", "wmm": 51, "hmm": 51}, {"id": "uae-visa", "name": "UAE Visa (43×55 mm)", "slug": "uae-visa-photo-size", "wmm": 43, "hmm": 55}, {"id": "saudi-visa", "name": "Saudi Arabia Visa (40×60 mm)", "slug": "saudi-visa-photo-size", "wmm": 40, "hmm": 60}, {"id": "japan-visa", "name": "Japan Visa (45×45 mm)", "slug": "japan-visa-photo-size", "wmm": 45, "hmm": 45}, {"id": "india-pan", "name": "India PAN Card (25×35 mm)", "slug": "india-pan-photo-size", "wmm": 25, "hmm": 35}, {"id": "instagram-post", "name": "Instagram Post (1080×1080 px)", "slug": "instagram-post-size", "px": [1080, 1080], "social": 1}, {"id": "instagram-story", "name": "Instagram Story (1080×1920 px)", "slug": "instagram-story-size", "px": [1080, 1920], "social": 1}, {"id": "youtube-thumbnail", "name": "YouTube Thumbnail (1280×720 px)", "slug": "youtube-thumbnail-size", "px": [1280, 720], "social": 1}, {"id": "facebook-cover", "name": "Facebook Cover (820×312 px)", "slug": "facebook-cover-size", "px": [820, 312], "social": 1}, {"id": "linkedin-banner", "name": "LinkedIn Banner (1584×396 px)", "slug": "linkedin-banner-size", "px": [1584, 396], "social": 1}, {"id": "x-header", "name": "X (Twitter) Header (1500×500 px)", "slug": "x-header-size", "px": [1500, 500], "social": 1}, {"id": "whatsapp-dp", "name": "WhatsApp Profile Picture (500×500 px)", "slug": "whatsapp-dp-size", "px": [500, 500], "social": 1}, {"id": "pinterest-pin", "name": "Pinterest Pin (1000×1500 px)", "slug": "pinterest-pin-size", "px": [1000, 1500], "social": 1}];
+const $=id=>document.getElementById(id);
+const cv=$("cv"),ctx=cv.getContext("2d");
+let img=null,zoom=1,ox=0,oy=0,cur=DOCS[0];
+
+DOCS.forEach(d=>{const o=document.createElement("option");o.value=d.id;o.textContent=d.name;$("doc").appendChild(o)});
+
+function size(d){return d.px?d.px:[Math.round(d.wmm/25.4*300),Math.round(d.hmm/25.4*300)]}
+
+function setDoc(id,fromUrl){
+  cur=DOCS.find(d=>d.id===id)||DOCS[0];
+  $("doc").value=cur.id;
+  const [w,h]=size(cur);
+  cv.width=w;cv.height=h;ox=oy=0;
+  $("guide").style.display=cur.social?"none":"block";
+  if(!window.STATIC)$("h1").textContent=cur.name.replace(/ \(.*\)/,"")+" Photo Maker";
+  if(!window.STATIC)document.title="Free "+cur.name+" Photo Maker – Exact Size Online";
+  if(!window.STATIC)$("lead").textContent="Make a "+cur.name+" photo online. Drag, zoom and download at the exact size. Your photo never leaves your device.";
+  if(!window.STATIC)$("spec-title").textContent=cur.name.replace(/ \(.*\)/,"")+" photo size";
+  if(!window.STATIC)$("spec").innerHTML=cur.px
+    ?`<tr><th>Pixels</th><td>${w} × ${h} px</td></tr>`
+    :`<tr><th>Millimetres</th><td>${cur.wmm} × ${cur.hmm} mm</td></tr><tr><th>Inches</th><td>${(cur.wmm/25.4).toFixed(2)} × ${(cur.hmm/25.4).toFixed(2)} in</td></tr><tr><th>Pixels (300 DPI)</th><td>${w} × ${h} px</td></tr>`;
+  if(fromUrl!==true&&!window.STATIC)history.replaceState(null,"","?doc="+cur.id);
+  draw();
+}
+
+function draw(){
+  const w=cv.width,h=cv.height;
+  ctx.fillStyle=$("bg").value;ctx.fillRect(0,0,w,h);
+  if(!img)return;
+  const base=Math.max(w/img.width,h/img.height),s=base*zoom;
+  ctx.drawImage(img,w/2+ox-img.width*s/2,h/2+oy-img.height*s/2,img.width*s,img.height*s);
+}
+
+$("file").onchange=e=>{
+  const f=e.target.files[0];if(!f)return;
+  const im=new Image();
+  im.onload=()=>{img=im;zoom=1;ox=oy=0;$("zoom").value=1;$("dl").disabled=$("sheet").disabled=false;$("hint").textContent="Drag to move, use Zoom to resize.";draw();URL.revokeObjectURL(im.src)};
+  im.onerror=()=>{$("hint").textContent="That file could not be opened. Try a JPG or PNG photo."};
+  im.src=URL.createObjectURL(f);
+};
+$("zoom").oninput=e=>{zoom=+e.target.value;draw()};
+$("bg").oninput=draw;
+$("doc").onchange=e=>{const d=DOCS.find(x=>x.id===e.target.value);if(window.STATIC&&d.slug)location.href="/"+d.slug+"/";else setDoc(e.target.value)};
+
+// Drag to reposition
+let drag=null;
+const stage=$("stage");
+stage.onpointerdown=e=>{if(!img)return;drag={x:e.clientX,y:e.clientY,ox,oy};stage.setPointerCapture(e.pointerId);stage.style.cursor="grabbing"};
+stage.onpointermove=e=>{if(!drag)return;const k=cv.width/stage.getBoundingClientRect().width;ox=drag.ox+(e.clientX-drag.x)*k;oy=drag.oy+(e.clientY-drag.y)*k;draw()};
+stage.onpointerup=stage.onpointercancel=()=>{drag=null;stage.style.cursor="grab"};
+
+function save(canvas,name){
+  canvas.toBlob(b=>{const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),2000)},"image/jpeg",.95);
+}
+$("dl").onclick=()=>save(cv,cur.id+"-photo.jpg");
+
+$("sheet").onclick=()=>{
+  const W=1800,H=1200,gap=24,pw=cv.width,ph=cv.height;
+  if(pw+gap>W||ph+gap>H){$("hint").textContent="This size is too large for a 4×6 in sheet. Use Download instead.";return}
+  const cols=Math.floor((W-gap)/(pw+gap)),rows=Math.floor((H-gap)/(ph+gap));
+  const sx=Math.round((W-(cols*pw+(cols-1)*gap))/2),sy=Math.round((H-(rows*ph+(rows-1)*gap))/2);
+  const c=document.createElement("canvas");c.width=W;c.height=H;
+  const x=c.getContext("2d");x.fillStyle="#fff";x.fillRect(0,0,W,H);
+  for(let r=0;r<rows;r++)for(let k=0;k<cols;k++){
+    const px=sx+k*(pw+gap),py=sy+r*(ph+gap);
+    x.drawImage(cv,px,py);x.strokeStyle="#bbb";x.lineWidth=1;x.strokeRect(px+.5,py+.5,pw-1,ph-1);
+  }
+  save(c,cur.id+"-print-sheet-4x6.jpg");
+};
+
+// Programmatic-style entry: ?doc=uk-passport preselects a document
+const q=window.PRESET||new URLSearchParams(location.search).get("doc");
+setDoc(q||DOCS[0].id,true);
+</script>
+<div style="text-align:center;margin:20px auto;max-width:100%;overflow:hidden;">
+<script>
+  atOptions = {
+    'key' : 'b0e6736c6d041c6482f98d2ce37c6a06',
+    'format' : 'iframe',
+    'height' : 90,
+    'width' : 728,
+    'params' : {}
+  };
+</script>
+<script data-cfasync="false" src="https://bauval.org/22/b0e6736c6d041c6482f98d2ce37c6a06"></script>
+</div>
+<script data-cfasync="false" src="https://bauval.org/14/a3273634181e18c76238223ecad89f82"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "94d3f6d68dfa47948439c5da0995ab1d"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

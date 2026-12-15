@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://photofit.allboweveryone.workers.dev/sitemap.xml
